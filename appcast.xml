@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>KeySail Updates</title>
+    <sparkle:bundleIdentifier>local.keysail.community</sparkle:bundleIdentifier>
+    <link>https://serzh-shpalyutin.github.io/key-sail/</link>
+    <description>Стабильные обновления KeySail</description>
+    <language>ru</language>
+    <item>
+      <title>KeySail 0.9.0</title>
+      <sparkle:version>76</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 28 Dec 2026 23:09:45 +0000</pubDate>
+      <description sparkle:format="plain-text">Встроенное обновление KeySail. Проверка при запуске и ежедневно, установка только по подтверждению. Криптографически подписанный канал релизов. Для перехода с 0.8.60 и ниже необходимо один раз установить этот DMG. После обновления macOS может повторно запросить системные разрешения.
+</description>
+      <enclosure url="https://github.com/Serzh-Shpalyutin/KeySail/releases/download/v0.9.0/KeySail-0.9.0-arm64-unnotarized.dmg" length="7340506" type="application/octet-stream" sparkle:edSignature="TxdR3s/ErLtyG4+oTNCg34H4Knyvm5HXwEZG9UwB7EqBX+qXAwi8Mt//2FJY9x4BPSVpgNWqE4R09fGb+vA/Dg=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: wr8Yp7sfg+O68TajRiB8DJ+/veAAFq8JNLUtt9Csv+TnXn6JirDo4zWR2YLIgcobMhpXXibLFjnzb6ok5n/vAA==
+length: 1865
+-->

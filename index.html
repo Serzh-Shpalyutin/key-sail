@@ -47,13 +47,14 @@
     <section class="hero shell" id="top">
       <div class="hero-copy">
         <div class="eyebrow"><span class="live-dot"></span> Нативно для macOS <span class="eyebrow-sep">/</span> Open source</div>
-        <h1>Печатай<br>на своём<br><span class="gradient">языке.</span></h1>
+        <h1>Печатай<br> на своём<br> <span class="gradient">языке.</span></h1>
         <p class="lead">KeySail сам исправляет раскладку и опечатки, пока ты печатаешь. Без лишних действий, сервера и подписок.</p>
         <div class="hero-actions">
           <a class="button button-primary" data-download href="https://github.com/Serzh-Shpalyutin/KeySail/releases/latest"><svg><use href="#i-download"/></svg> Скачать для macOS <svg class="button-arrow"><use href="#i-arrow"/></svg></a>
           <a class="button button-secondary" href="https://github.com/Serzh-Shpalyutin/KeySail"><svg><use href="#i-github"/></svg> Исходный код</a>
         </div>
         <p class="download-meta"><span data-version>Актуальный релиз</span><span class="meta-dot"></span> Apple Silicon <span class="meta-dot"></span><span data-size>DMG</span></p>
+        <a class="hero-help" href="#gatekeeper">macOS не открывает приложение? <svg><use href="#i-arrow"/></svg></a>
       </div>
       <div class="hero-art" aria-label="Иллюстрация исправления раскладки">
         <div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div>
@@ -61,7 +62,7 @@
         <img class="floating-icon" src="assets/keysail.png" width="150" height="150" alt="Фирменная иконка KeySail">
         <div class="demo-window">
           <div class="window-head"><div class="traffic"><i></i><i></i><i></i></div><span>Пример ввода</span><span class="window-label">KeySail</span></div>
-          <div class="demo-body">
+          <div class="demo-body" aria-live="polite">
             <div class="demo-eyebrow"><span id="demo-mode">Раскладка</span><span class="mode-light"></span></div>
             <div class="typing-line"><span class="layout-tag" id="demo-before-lang">EN</span><span id="demo-before" class="wrong">ghbdtn</span><span class="caret"></span></div>
             <div class="divider-line"><span></span><i><svg><use href="#i-swap"/></svg></i><span></span></div>
@@ -114,7 +115,7 @@
         <article class="feature"><span class="icon-box"><svg><use href="#i-sound"/></svg></span><h3>Мягкий звуковой сигнал</h3><p>Тихий звук механической клавиатуры подтверждает успешную замену. Его можно выключить или прослушать в настройках.</p></article>
       </div>
       <div class="shortcuts">
-        <div><span class="kicker">Управление</span><h3>Горячие клавиши под тебя.</h3><p>Все сочетания можно переназначить. Настройки открываются из строки меню.</p></div>
+        <div><span class="kicker">Управление</span><h3>Горячие клавиши под тебя.</h3><p>Все сочетания можно переназначить. Настройки открываются из строки меню, а открытые окна доступны через Cmd+Tab. Закрытые окна не занимают Dock.</p></div>
         <div class="shortcut-list">
           <div><span>Исправить раскладку</span><span class="key-group"><kbd>⌃</kbd><kbd>⌥</kbd><kbd>K</kbd></span></div>
           <div><span>Отменить исправление</span><span class="key-group"><kbd>⌃</kbd><kbd>⌥</kbd><kbd>Z</kbd></span></div>
@@ -136,7 +137,7 @@
         <div class="install-card"><span class="step-number">02</span><h3>Перенеси в «Программы»</h3><p>Заверши работу других переключателей, открой DMG и перетащи KeySail в Applications. Запусти его оттуда.</p><div class="mini-transfer"><img src="assets/keysail.png" alt="" width="42" height="42"><svg><use href="#i-arrow"/></svg><span class="folder-shape">A</span></div></div>
         <div class="install-card"><span class="step-number">03</span><h3>Выдай разрешения</h3><p>Экран приветствия поможет открыть «Универсальный доступ» и «Мониторинг ввода». При необходимости перетащи значок приложения прямо в список разрешений.</p><span class="pill"><svg><use href="#i-check"/></svg> Только с твоего согласия</span></div>
       </div>
-      <div class="notice">
+      <div class="notice" id="gatekeeper">
         <div class="notice-title"><span class="notice-icon"><svg><use href="#i-shield"/></svg></span><div><span class="kicker">Важно при первом запуске</span><h3>Если macOS не открывает KeySail</h3></div></div>
         <p>KeySail бесплатный и пока распространяется с технической подписью ad hoc, без нотарификации Apple. Поэтому macOS может показать предупреждение о невозможности проверки. Это не означает, что Apple обнаружила вредоносный код, но продолжай только если доверяешь источнику и проверил SHA-256.</p>
         <ol class="notice-steps"><li>В предупреждении нажми <b>«Готово»</b>.</li><li>Открой <b>«Системные настройки» → «Конфиденциальность и безопасность»</b>.</li><li>В разделе «Безопасность» найди KeySail и выбери <b>«Всё равно открыть»</b> (Open Anyway).</li><li>Подтверди запуск и при необходимости введи пароль Mac.</li></ol>

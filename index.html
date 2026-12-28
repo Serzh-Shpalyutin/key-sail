@@ -15,7 +15,7 @@
   <link rel="apple-touch-icon" href="assets/keysail.png">
   <title>KeySail — печатай на своём языке</title>
   <link rel="stylesheet" href="styles.css">
-  <script defer src="app.js"></script>
+  <script defer src="app.js?v=0.9.0"></script>
 </head>
 <body>
   <a class="skip" href="#main">Перейти к содержанию</a>
@@ -40,7 +40,7 @@
     <div class="shell nav">
       <a class="brand" href="#top" aria-label="KeySail, на главную"><img src="assets/keysail.png" width="42" height="42" alt=""><span>KeySail<span class="brand-dot">.</span></span></a>
       <nav aria-label="Навигация"><a href="#features">Возможности</a><a href="#installation">Установка</a><a href="https://github.com/Serzh-Shpalyutin/KeySail">GitHub <svg><use href="#i-arrow"/></svg></a></nav>
-      <a class="button button-small button-quiet" data-download href="https://github.com/Serzh-Shpalyutin/KeySail/releases/latest"><svg><use href="#i-download"/></svg> Скачать</a>
+      <a class="button button-small button-quiet" data-download href="https://github.com/Serzh-Shpalyutin/KeySail/releases/download/v0.9.0/KeySail-0.9.0-arm64-unnotarized.dmg"><svg><use href="#i-download"/></svg> Скачать</a>
     </div>
   </header>
   <main id="main">
@@ -50,10 +50,10 @@
         <h1>Печатай<br> на своём<br> <span class="gradient">языке.</span></h1>
         <p class="lead">KeySail сам исправляет раскладку и опечатки, пока ты печатаешь. Без лишних действий, сервера и подписок.</p>
         <div class="hero-actions">
-          <a class="button button-primary" data-download href="https://github.com/Serzh-Shpalyutin/KeySail/releases/latest"><svg><use href="#i-download"/></svg> Скачать для macOS <svg class="button-arrow"><use href="#i-arrow"/></svg></a>
+          <a class="button button-primary" data-download href="https://github.com/Serzh-Shpalyutin/KeySail/releases/download/v0.9.0/KeySail-0.9.0-arm64-unnotarized.dmg"><svg><use href="#i-download"/></svg> Скачать для macOS <svg class="button-arrow"><use href="#i-arrow"/></svg></a>
           <a class="button button-secondary" href="https://github.com/Serzh-Shpalyutin/KeySail"><svg><use href="#i-github"/></svg> Исходный код</a>
         </div>
-        <p class="download-meta"><span data-version>Актуальный релиз</span><span class="meta-dot"></span> Apple Silicon <span class="meta-dot"></span><span data-size>DMG</span></p>
+        <p class="download-meta"><span data-version>v0.9.0</span><span class="meta-dot"></span> Apple Silicon <span class="meta-dot"></span><span data-size>7,0 МБ · DMG</span></p>
         <div class="hero-links"><a class="hero-help" href="#updates">Встроенные обновления с версии 0.9.0 <svg><use href="#i-arrow"/></svg></a>
         <a class="hero-help" href="#gatekeeper">macOS не открывает приложение? <svg><use href="#i-arrow"/></svg></a></div>
       </div>
@@ -134,7 +134,7 @@
     <section class="section shell" id="installation">
       <div class="section-heading"><span class="kicker">03 — Установка</span><div><h2>Готов к работе<br>за несколько шагов.</h2><p>Сборка для Mac с Apple Silicon. Разработка и ручные проверки проведены на macOS 27; минимальная версия сборки — macOS 15, предыдущие версии ОС ещё не проверены комплексно.</p></div></div>
       <div class="install-grid">
-        <div class="install-card"><span class="step-number">01</span><h3>Скачай DMG</h3><p>Загрузи последний релиз с GitHub и проверь SHA-256 по соответствующему файлу контрольной суммы.</p><a class="text-link" data-download href="https://github.com/Serzh-Shpalyutin/KeySail/releases/latest">Скачать KeySail <svg><use href="#i-arrow"/></svg></a><a data-checksum class="sub-link" href="https://github.com/Serzh-Shpalyutin/KeySail/releases/latest">Контрольная сумма SHA-256</a></div>
+        <div class="install-card"><span class="step-number">01</span><h3>Скачай DMG</h3><p>Загрузи последний релиз с GitHub и проверь SHA-256 по соответствующему файлу контрольной суммы.</p><a class="text-link" data-download href="https://github.com/Serzh-Shpalyutin/KeySail/releases/download/v0.9.0/KeySail-0.9.0-arm64-unnotarized.dmg">Скачать KeySail <svg><use href="#i-arrow"/></svg></a><a data-checksum class="sub-link" href="https://github.com/Serzh-Shpalyutin/KeySail/releases/download/v0.9.0/KeySail-0.9.0-arm64-unnotarized.dmg.sha256">Контрольная сумма SHA-256</a></div>
         <div class="install-card"><span class="step-number">02</span><h3>Перенеси в «Программы»</h3><p>Заверши работу других переключателей, открой DMG и перетащи KeySail в Applications. Запусти его оттуда.</p><div class="mini-transfer"><img src="assets/keysail.png" alt="" width="42" height="42"><svg><use href="#i-arrow"/></svg><span class="folder-shape">A</span></div></div>
         <div class="install-card"><span class="step-number">03</span><h3>Выдай разрешения</h3><p>Экран приветствия поможет открыть «Универсальный доступ» и «Мониторинг ввода». При необходимости перетащи значок приложения прямо в список разрешений.</p><span class="pill"><svg><use href="#i-check"/></svg> Только с твоего согласия</span></div>
       </div>
@@ -160,7 +160,7 @@
     </section>
     <section class="shell final-cta">
       <div><img src="assets/keysail.png" alt="" width="76" height="76"><h2>Печатай свободно.</h2><p>Бесплатно. Локально. На твоём Mac.</p></div>
-      <a class="button button-primary" data-download href="https://github.com/Serzh-Shpalyutin/KeySail/releases/latest"><svg><use href="#i-download"/></svg> Скачать KeySail</a>
+      <a class="button button-primary" data-download href="https://github.com/Serzh-Shpalyutin/KeySail/releases/download/v0.9.0/KeySail-0.9.0-arm64-unnotarized.dmg"><svg><use href="#i-download"/></svg> Скачать KeySail</a>
     </section>
   </main>
   <footer class="footer shell">

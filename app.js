@@ -8,12 +8,23 @@ function trustworthyAsset(asset, tag, extension) {
   const exactNames = ["KeySail-" + version + "-arm64-unnotarized" + extension, "KeySail-" + version + "-arm64" + extension];
   return exactNames.includes(asset.name) && asset.browser_download_url === assetBase + tag + "/" + asset.name;
 }
+// Do not downgrade the last release explicitly published on the landing page
+// if the public GitHub API returns a cached older response.
+const publishedVersion = document.querySelector("[data-version]").textContent.trim();
+function isOlder(candidate, current) {
+  const a = candidate.slice(1).split(".").map(Number), b = current.slice(1).split(".").map(Number);
+  for (let i = 0; i < 3; i++) {
+    if (a[i] !== b[i]) return a[i] < b[i];
+  }
+  return false;
+}
 async function loadRelease() {
   try {
-    const response = await fetch(releaseAPI, { credentials: "omit", headers: { Accept: "application/vnd.github+json" } });
+    const response = await fetch(releaseAPI, { credentials: "omit", cache: "no-store", headers: { Accept: "application/vnd.github+json" } });
     if (!response.ok) return;
     const release = await response.json();
     if (release.draft || release.prerelease || typeof release.tag_name !== "string" || !/^v\d+\.\d+\.\d+$/.test(release.tag_name) || !Array.isArray(release.assets)) return;
+    if (isOlder(release.tag_name, publishedVersion)) return;
     const dmg = release.assets.find(asset => trustworthyAsset(asset, release.tag_name, ".dmg"));
     if (!dmg) return;
     document.querySelectorAll("[data-download]").forEach(link => link.href = dmg.browser_download_url);
@@ -24,7 +35,7 @@ async function loadRelease() {
     const sha = release.assets.find(asset => trustworthyAsset(asset, release.tag_name, ".dmg.sha256"));
     document.querySelectorAll("[data-checksum]").forEach(link => link.href = sha ? sha.browser_download_url : releases);
   } catch {
-    // All download buttons retain the official /releases/latest link.
+    // Keep the verified release embedded in the HTML.
   }
 }
 const examples = {

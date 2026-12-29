@@ -8,17 +8,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Стабильные обновления KeySail</description>
     <language>ru</language>
     <item>
-      <title>KeySail 0.9.0</title>
-      <sparkle:version>76</sparkle:version>
-      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+      <title>KeySail 0.9.1</title>
+      <sparkle:version>77</sparkle:version>
+      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <pubDate>Mon, 28 Dec 2026 23:09:45 +0000</pubDate>
-      <description sparkle:format="plain-text">Встроенное обновление KeySail. Проверка при запуске и ежедневно, установка только по подтверждению. Криптографически подписанный канал релизов. Для перехода с 0.8.60 и ниже необходимо один раз установить этот DMG. После обновления macOS может повторно запросить системные разрешения.
+      <pubDate>Tue, 29 Dec 2026 07:39:23 +0000</pubDate>
+      <description sparkle:format="plain-text">KeySail 0.9.1
+
+Улучшено восстановление активного поля Яндекс Браузера при временной потере AX-фокуса, включая чат Twitch. Защита чувствительных полей, проверка каретки и безопасная запись сохранены. Автосмена раскладки в Twitch подтверждена владельцем на новой сборке; локальные регрессионные тесты прошли.
+
+Обновления из приложения доступны с 0.9.0. Установка только после подтверждения. После обновления macOS может повторно запросить системные разрешения.
 </description>
-      <enclosure url="https://github.com/Serzh-Shpalyutin/KeySail/releases/download/v0.9.0/KeySail-0.9.0-arm64-unnotarized.dmg" length="7340506" type="application/octet-stream" sparkle:edSignature="TxdR3s/ErLtyG4+oTNCg34H4Knyvm5HXwEZG9UwB7EqBX+qXAwi8Mt//2FJY9x4BPSVpgNWqE4R09fGb+vA/Dg=="></enclosure>
+      <enclosure url="https://github.com/Serzh-Shpalyutin/KeySail/releases/download/v0.9.1/KeySail-0.9.1-arm64-unnotarized.dmg" length="7341202" type="application/octet-stream" sparkle:edSignature="f+l8cP5ETzbd8pjUsSMl2RjLSM/pkESUmtEKPfb7qUCaBvjHrAIuqRGLaxwzhVmUqHvrvSRVyegH69aRLDGRCg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wr8Yp7sfg+O68TajRiB8DJ+/veAAFq8JNLUtt9Csv+TnXn6JirDo4zWR2YLIgcobMhpXXibLFjnzb6ok5n/vAA==
-length: 1865
+edSignature: swzhnfLrH2C5WjxZi+diLYIDH9+R+mr1iKd6fcMD+WREwRwiRPD3LXUa49RN8xyO+Lg72gr5kD/5Ofqzj0t5Aw==
+length: 2175
 -->

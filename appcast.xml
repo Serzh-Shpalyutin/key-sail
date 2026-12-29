@@ -8,21 +8,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Стабильные обновления KeySail</description>
     <language>ru</language>
     <item>
-      <title>KeySail 0.9.1</title>
-      <sparkle:version>77</sparkle:version>
-      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+      <title>KeySail 0.9.6</title>
+      <sparkle:version>82</sparkle:version>
+      <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <pubDate>Tue, 29 Dec 2026 07:39:23 +0000</pubDate>
-      <description sparkle:format="plain-text">KeySail 0.9.1
+      <pubDate>Tue, 29 Dec 2026 18:51:09 +0000</pubDate>
+      <description sparkle:format="plain-text">KeySail 0.9.6 — встроенный скриншотер
 
-Улучшено восстановление активного поля Яндекс Браузера при временной потере AX-фокуса, включая чат Twitch. Защита чувствительных полей, проверка каретки и безопасная запись сохранены. Автосмена раскладки в Twitch подтверждена владельцем на новой сборке; локальные регрессионные тесты прошли.
+• Захват области экрана или окна: Control + Option + S либо меню KeySail.
+• Компактный редактор: карандаш, маркер, стрелки, фигуры, текст, эмодзи, нумерованные комментарии, выбор цвета и толщины.
+• Перемещение и изменение размера объектов, дублирование, порядок слоёв, отмена и повтор.
+• Размытие и непрозрачное скрытие конфиденциальных областей.
+• Локальное распознавание текста Apple Vision: выделите нужную область пунктирной рамкой или распознайте весь снимок.
+• Сохранение и копирование сведённого PNG; комментарии экспортируются в отдельной колонке.
 
-Обновления из приложения доступны с 0.9.0. Установка только после подтверждения. После обновления macOS может повторно запросить системные разрешения.
+Снимки и OCR обрабатываются на Mac, без облака, записи звука или фонового захвата. При первом захвате разрешите доступ к экрану в системных настройках macOS.
+
+Сохранены возможности исправления ввода из 0.9.1; улучшена устойчивость проверки орфографии к различиям системных словарей. Обновления из приложения работают начиная с 0.9.0. Установка только после подтверждения. macOS может повторно запросить разрешения после обновления.
 </description>
-      <enclosure url="https://github.com/Serzh-Shpalyutin/KeySail/releases/download/v0.9.1/KeySail-0.9.1-arm64-unnotarized.dmg" length="7341202" type="application/octet-stream" sparkle:edSignature="f+l8cP5ETzbd8pjUsSMl2RjLSM/pkESUmtEKPfb7qUCaBvjHrAIuqRGLaxwzhVmUqHvrvSRVyegH69aRLDGRCg=="></enclosure>
+      <enclosure url="https://github.com/Serzh-Shpalyutin/KeySail/releases/download/v0.9.6/KeySail-0.9.6-arm64-unnotarized.dmg" length="7648875" type="application/octet-stream" sparkle:edSignature="mXisTOAYe2r8q52HoPq/W55DrfyhMsRNtXMk6yLVZc76qQHO3XEdPoKHUuZjToji6fM7IkwXOOq3CgDzMFYhAg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: swzhnfLrH2C5WjxZi+diLYIDH9+R+mr1iKd6fcMD+WREwRwiRPD3LXUa49RN8xyO+Lg72gr5kD/5Ofqzj0t5Aw==
-length: 2175
+edSignature: +Fj9V/rhYXrWamRKt137woj9owo3GjauhADiwarCGJvGTMYKGF6JRk9zFF2DZl2m0D0MIBmkn1F/V8Or+MW0Cg==
+length: 3181
 -->
